@@ -3729,6 +3729,12 @@
 		(uuid "90bcb0b0-23ab-48e7-ad6c-76eccbfb69e4")
 	)
 	(junction
+		(at 80.01 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "92ffd161-62e3-4eed-8c6e-f616e01b53f4")
+	)
+	(junction
 		(at 54.61 33.02)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3751,6 +3757,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d7c7f04b-8de3-432f-9fdf-757c326247fa")
+	)
+	(junction
+		(at 92.71 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d8699a25-3061-4de2-89a6-b98af8b62531")
+	)
+	(junction
+		(at 107.95 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e333ba20-0eac-4b0f-87d5-db35083924a6")
 	)
 	(no_connect
 		(at 165.1 49.53)
@@ -3798,6 +3816,16 @@
 	)
 	(wire
 		(pts
+			(xy 68.58 86.36) (xy 72.39 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "005c15e3-cf76-443b-bfd7-eac8ac11b265")
+	)
+	(wire
+		(pts
 			(xy 107.95 30.48) (xy 107.95 33.02)
 		)
 		(stroke
@@ -3805,6 +3833,16 @@
 			(type default)
 		)
 		(uuid "02f9af30-260e-470b-b067-b8b25bd8c5fa")
+	)
+	(wire
+		(pts
+			(xy 107.95 78.74) (xy 107.95 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0cb89f51-63b1-4dc0-bf27-c98fa3c8d4b2")
 	)
 	(wire
 		(pts
@@ -3878,6 +3916,26 @@
 	)
 	(wire
 		(pts
+			(xy 92.71 78.74) (xy 92.71 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b8c01c1-3bde-4acb-a96b-dff3ce407126")
+	)
+	(wire
+		(pts
+			(xy 107.95 91.44) (xy 107.95 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45a3cf69-7cf2-41e8-9fd5-0e7444e9ab67")
+	)
+	(wire
+		(pts
 			(xy 54.61 31.75) (xy 54.61 33.02)
 		)
 		(stroke
@@ -3885,6 +3943,16 @@
 			(type default)
 		)
 		(uuid "4caf6c72-010e-4a98-a25c-6221492bd6f8")
+	)
+	(wire
+		(pts
+			(xy 77.47 86.36) (xy 80.01 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f5a1d35-47bd-47c4-981d-460208af4cb8")
 	)
 	(wire
 		(pts
@@ -3905,6 +3973,16 @@
 			(type default)
 		)
 		(uuid "56624eb3-ba90-4737-9fad-da568e7663b8")
+	)
+	(wire
+		(pts
+			(xy 92.71 77.47) (xy 107.95 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c044b97-0a20-4e0d-b863-0c1bc0890012")
 	)
 	(wire
 		(pts
@@ -3988,6 +4066,26 @@
 	)
 	(wire
 		(pts
+			(xy 80.01 88.9) (xy 80.01 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f795804-f53e-403f-895e-a40557d1387c")
+	)
+	(wire
+		(pts
+			(xy 92.71 91.44) (xy 92.71 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8437fddf-e7ee-4b52-99e7-548c8e047040")
+	)
+	(wire
+		(pts
 			(xy 66.04 22.86) (xy 66.04 25.4)
 		)
 		(stroke
@@ -4025,6 +4123,16 @@
 			(type default)
 		)
 		(uuid "944fc4e1-6295-4e78-9e33-01d773adc551")
+	)
+	(wire
+		(pts
+			(xy 81.28 88.9) (xy 80.01 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95a65cca-8906-4962-a874-f5e22186c02a")
 	)
 	(wire
 		(pts
@@ -4108,6 +4216,16 @@
 	)
 	(wire
 		(pts
+			(xy 107.95 77.47) (xy 119.38 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc796529-363b-4187-8b00-3d3c54bd7da4")
+	)
+	(wire
+		(pts
 			(xy 86.36 52.07) (xy 92.71 52.07)
 		)
 		(stroke
@@ -4145,6 +4263,26 @@
 			(type default)
 		)
 		(uuid "cde7c5f5-0cc2-4376-8636-cda4b596c640")
+	)
+	(wire
+		(pts
+			(xy 86.36 88.9) (xy 92.71 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd6535ec-be90-4617-a55e-dd950d453200")
+	)
+	(wire
+		(pts
+			(xy 80.01 83.82) (xy 85.09 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df8e4d3c-2275-4b44-a3d1-2c1cfb1f7cbb")
 	)
 	(wire
 		(pts
@@ -4218,6 +4356,16 @@
 	)
 	(wire
 		(pts
+			(xy 80.01 86.36) (xy 80.01 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f223439e-2523-4614-b980-a7f78e30dc94")
+	)
+	(wire
+		(pts
 			(xy 54.61 22.86) (xy 54.61 24.13)
 		)
 		(stroke
@@ -4235,6 +4383,30 @@
 			(type default)
 		)
 		(uuid "ffd08e16-9856-4823-a746-fed06dfd2a53")
+	)
+	(global_label "RESET"
+		(shape input)
+		(at 68.58 86.36 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "40e26769-576f-4539-91f7-30e173394d84")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 59.8497 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 	)
 	(global_label "PWRKEY"
 		(shape input)
@@ -4333,6 +4505,84 @@
 			(project "hlavni_deska_vlcrfon"
 				(path "/867a50dd-dd9b-496b-b9fa-1eee3d409426"
 					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 92.71 91.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2fb9ddfe-2ec3-4e54-b779-fe28ff675bd4")
+		(property "Reference" "#PWR015"
+			(at 92.71 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 92.71 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 92.71 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 92.71 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 92.71 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5bff2c71-7362-4f64-8a42-3f45642d2760")
+		)
+		(instances
+			(project "hlavni_deska_vlcrfon"
+				(path "/867a50dd-dd9b-496b-b9fa-1eee3d409426"
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -4501,6 +4751,85 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
+		(at 83.82 88.9 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "49203010-8a60-43dc-b845-3786634c96e0")
+		(property "Reference" "R4"
+			(at 83.82 86.36 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "47k"
+			(at 83.82 91.44 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 83.82 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 83.82 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 83.82 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "64978490-9848-442b-8600-d1854e696ddb")
+		)
+		(pin "2"
+			(uuid "2662c71b-d426-43a6-a5ed-1137235d04c6")
+		)
+		(instances
+			(project "hlavni_deska_vlcrfon"
+				(path "/867a50dd-dd9b-496b-b9fa-1eee3d409426"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
 		(at 74.93 49.53 270)
 		(unit 1)
 		(body_style 1)
@@ -4520,7 +4849,7 @@
 				)
 			)
 		)
-		(property "Value" "47k"
+		(property "Value" "4.7k"
 			(at 74.93 52.07 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4885,6 +5214,85 @@
 			(project "hlavni_deska_vlcrfon"
 				(path "/867a50dd-dd9b-496b-b9fa-1eee3d409426"
 					(reference "#PWR011")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 74.93 86.36 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8cc579c9-86f4-449b-875b-4466febfd42f")
+		(property "Reference" "R3"
+			(at 74.93 83.82 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 74.93 88.9 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 74.93 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 74.93 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 74.93 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7ee50541-0163-4f84-ad25-6ce970301cd6")
+		)
+		(pin "2"
+			(uuid "e76d7ca1-920a-4420-8a85-838bb840ac0f")
+		)
+		(instances
+			(project "hlavni_deska_vlcrfon"
+				(path "/867a50dd-dd9b-496b-b9fa-1eee3d409426"
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -5409,6 +5817,198 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 107.95 91.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b2f79696-8be9-4940-9640-bb9f531a81f5")
+		(property "Reference" "#PWR016"
+			(at 107.95 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 107.95 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 107.95 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 107.95 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 107.95 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b29d1d99-9812-49da-9f48-96761ba03117")
+		)
+		(instances
+			(project "hlavni_deska_vlcrfon"
+				(path "/867a50dd-dd9b-496b-b9fa-1eee3d409426"
+					(reference "#PWR016")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "JLCImport:ESDBW5V0A1_C5173252")
+		(at 107.95 83.82 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cdb6de7f-403f-474d-906b-6d7833b5dc6c")
+		(property "Reference" "U4"
+			(at 114.3 82.55 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TVS"
+			(at 114.3 85.09 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "JLCImport:ESDBW5V0A1_C5173252"
+			(at 107.95 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2209151800_Leiditech-ESDBW5V0A1_C5173252.pdf"
+			(at 107.95 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "-55℃~+125℃ 1 100nA 12V 360W@8/20us 5V 60pF 7.2V ESD IEC 61000-4-2、IEC 61000-4-5、IEC 61000-4-4 DFN1006-2 ESD and Surge Protection (TVS/ESD) ROHS"
+			(at 107.95 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5173252"
+			(at 107.95 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Leiditech"
+			(at 107.95 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part" "ESDBW5V0A1"
+			(at 107.95 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "3774bc1a-54c8-4491-9179-63a71dbd478d")
+		)
+		(pin "1"
+			(uuid "78d34b55-33f7-4947-b56d-34885eb00764")
+		)
+		(instances
+			(project "hlavni_deska_vlcrfon"
+				(path "/867a50dd-dd9b-496b-b9fa-1eee3d409426"
+					(reference "U4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "JLCImport:A7670E-LASE")
 		(at 142.24 104.14 0)
 		(unit 1)
@@ -5882,6 +6482,124 @@
 			(project "hlavni_deska_vlcrfon"
 				(path "/867a50dd-dd9b-496b-b9fa-1eee3d409426"
 					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Simulation_SPICE:NPN")
+		(at 90.17 83.82 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d62d4320-8641-4341-93b0-7f09d394c49b")
+		(property "Reference" "Q2"
+			(at 95.25 82.5499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "NPN"
+			(at 95.25 85.0899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 153.67 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_BJTs"
+			(at 153.67 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Bipolar transistor symbol for simulation only, substrate tied to the emitter"
+			(at 90.17 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "NPN"
+			(at 90.17 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" "GUMMELPOON"
+			(at 90.17 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=C 2=B 3=E"
+			(at 90.17 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8577da54-15d4-4b24-81ee-6eaa33e1ec7a")
+		)
+		(pin "3"
+			(uuid "2d0b8488-f564-4846-b9b9-9cde70240077")
+		)
+		(pin "2"
+			(uuid "52ff2192-8b21-48b8-a95d-7900ddeee83c")
+		)
+		(instances
+			(project "hlavni_deska_vlcrfon"
+				(path "/867a50dd-dd9b-496b-b9fa-1eee3d409426"
+					(reference "Q2")
 					(unit 1)
 				)
 			)
