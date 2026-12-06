@@ -661,13 +661,17 @@
         "uuid": "867a50dd-dd9b-496b-b9fa-1eee3d409426"
       }
     ],
-    "used_designators": "SIM1,TP1-6,R1-9,D1,Card1,C1-10,FB1,#PWR1-21,Q1-2,U1-5",
+    "used_designators": "MIC1,SIM1,JP1,TP1-11,R1-13,D1-2,Card1,C1-24,FB1,#PWR1-27,Q1-3,U1-8",
     "variants": []
   },
   "sheets": [
     [
       "867a50dd-dd9b-496b-b9fa-1eee3d409426",
       "Root"
+    ],
+    [
+      "2695ec19-a3c7-43b9-8b19-adeb9fec04ed",
+      "MIC_SPK"
     ]
   ],
   "text_variables": {},
