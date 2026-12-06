@@ -661,7 +661,7 @@
         "uuid": "867a50dd-dd9b-496b-b9fa-1eee3d409426"
       }
     ],
-    "used_designators": "MIC1,SIM1,JP1,TP1-11,R1-13,D1-2,Card1,C1-24,FB1,#PWR1-27,Q1-3,U1-8",
+    "used_designators": "J2,SW1,Q1-7,Y1,#PWR1-55,L1,FB1,C1-48,U1-8,D1-13,R1-22,TP1-11,JP1,SIM1,Card1,MIC1,RF1",
     "variants": []
   },
   "sheets": [
@@ -672,6 +672,10 @@
     [
       "2695ec19-a3c7-43b9-8b19-adeb9fec04ed",
       "MIC_SPK"
+    ],
+    [
+      "d92a1745-ae29-4634-819e-633c4473df1e",
+      "STM32"
     ]
   ],
   "text_variables": {},
