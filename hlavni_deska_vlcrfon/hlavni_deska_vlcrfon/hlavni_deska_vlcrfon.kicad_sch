@@ -14841,6 +14841,52 @@
 		)
 	)
 	(sheet
+		(at 213.36 142.24)
+		(size 12.7 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9d073566-26dd-4ab8-ac0b-de0bc31541f4")
+		(property "Sheetname" "AUDIO_DAC"
+			(at 213.36 141.5284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "untitled.kicad_sch"
+			(at 213.36 146.6346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "hlavni_deska_vlcrfon"
+				(path "/867a50dd-dd9b-496b-b9fa-1eee3d409426"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 234.95 88.9)
 		(size 19.05 30.48)
 		(exclude_from_sim no)

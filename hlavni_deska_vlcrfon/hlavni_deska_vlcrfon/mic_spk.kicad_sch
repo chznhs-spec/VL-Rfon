@@ -719,27 +719,16 @@
 		)
 		(uuid "4e3cc80c-91f1-4137-8662-8a2c40106503")
 	)
-	(rectangle
-		(start 166.37 120.65)
-		(end 176.53 130.81)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "520f5993-f769-4a61-b78a-9ca636204917")
-	)
-	(text "SPK"
+	(text "Bude doděláno s elektret"
 		(exclude_from_sim no)
-		(at 171.45 119.38 0)
+		(at 171.958 68.326 0)
 		(effects
 			(font
 				(size 1.27 1.27)
+				(color 255 47 59 1)
 			)
 		)
-		(uuid "d5bdcd33-4c34-486a-acf3-4d848941f3ae")
+		(uuid "3264389e-77b8-4e60-a49e-4b875008bd3c")
 	)
 	(text "MIC"
 		(exclude_from_sim no)
@@ -841,6 +830,16 @@
 	)
 	(wire
 		(pts
+			(xy 180.34 135.89) (xy 180.34 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15d39644-e01a-4b8f-9494-a3bfa252268f")
+	)
+	(wire
+		(pts
 			(xy 146.05 121.92) (xy 146.05 123.19)
 		)
 		(stroke
@@ -881,6 +880,16 @@
 	)
 	(wire
 		(pts
+			(xy 196.85 123.19) (xy 196.85 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3db7e2f4-cfec-47d7-9072-b42b48e50d53")
+	)
+	(wire
+		(pts
 			(xy 132.08 76.2) (xy 146.05 76.2)
 		)
 		(stroke
@@ -891,7 +900,7 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 123.19) (xy 166.37 123.19)
+			(xy 163.83 123.19) (xy 171.45 123.19)
 		)
 		(stroke
 			(width 0)
@@ -938,6 +947,16 @@
 			(type default)
 		)
 		(uuid "6ced206d-ec7c-44c3-aa9c-1e08e73ebb71")
+	)
+	(wire
+		(pts
+			(xy 196.85 135.89) (xy 196.85 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7019bc89-6a23-4c2f-8508-0ed7b96b91d2")
 	)
 	(wire
 		(pts
@@ -1001,7 +1020,7 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 128.27) (xy 166.37 128.27)
+			(xy 163.83 128.27) (xy 171.45 128.27)
 		)
 		(stroke
 			(width 0)
@@ -1061,6 +1080,26 @@
 	)
 	(wire
 		(pts
+			(xy 176.53 123.19) (xy 196.85 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c978d42b-8b80-4b8a-b401-25b00a7564d8")
+	)
+	(wire
+		(pts
+			(xy 176.53 128.27) (xy 180.34 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cccff51f-7676-4ac7-8f9d-db0c3379d0c5")
+	)
+	(wire
+		(pts
 			(xy 125.73 128.27) (xy 132.08 128.27)
 		)
 		(stroke
@@ -1088,6 +1127,16 @@
 			(type default)
 		)
 		(uuid "e964e104-2d40-4ea4-b805-352597536815")
+	)
+	(wire
+		(pts
+			(xy 180.34 128.27) (xy 180.34 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee29d7e4-59bd-4e78-8967-2d9932913a32")
 	)
 	(wire
 		(pts
@@ -1181,6 +1230,78 @@
 			)
 		)
 	)
+	(global_label "MODEM_N_SEL"
+		(shape input)
+		(at 180.34 128.27 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "856bf4a8-83eb-4646-b02d-97ef3b8eba6b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 196.6298 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "VREF_AUDIO"
+		(shape input)
+		(at 196.85 139.7 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9e58e0c8-dc88-47a6-b2ab-ddd346b9f061")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 196.85 153.8734 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "MODEM_P_SEL"
+		(shape input)
+		(at 196.85 123.19 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b620f124-3f75-4610-8c5e-7d2bce1847a0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 213.0793 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "MIC_N"
 		(shape input)
 		(at 109.22 81.28 180)
@@ -1194,6 +1315,30 @@
 		(uuid "d2ab4691-8dc9-4038-842d-b3670c891a32")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 100.6105 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "VREF_AUDIO"
+		(shape input)
+		(at 180.34 139.7 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "de065805-6631-4d96-b348-58f74a3fd9f2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 180.34 153.8734 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1359,6 +1504,86 @@
 			(project "hlavni_deska_vlcrfon"
 				(path "/867a50dd-dd9b-496b-b9fa-1eee3d409426/2695ec19-a3c7-43b9-8b19-adeb9fec04ed"
 					(reference "C19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 173.99 123.19 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0ae2be52-edf9-4b0a-99e9-154d6bd54be2")
+		(property "Reference" "R28"
+			(at 173.99 118.11 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "120k"
+			(at 173.99 120.65 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 173.99 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 173.99 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 173.99 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8c931cad-222a-47aa-830b-768db59627b1")
+		)
+		(pin "1"
+			(uuid "d3e2fccb-e49c-434d-b679-a764175efcab")
+		)
+		(instances
+			(project "hlavni_deska_vlcrfon"
+				(path "/867a50dd-dd9b-496b-b9fa-1eee3d409426/2695ec19-a3c7-43b9-8b19-adeb9fec04ed"
+					(reference "R28")
 					(unit 1)
 				)
 			)
@@ -1835,6 +2060,85 @@
 			(project "hlavni_deska_vlcrfon"
 				(path "/867a50dd-dd9b-496b-b9fa-1eee3d409426/2695ec19-a3c7-43b9-8b19-adeb9fec04ed"
 					(reference "D8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 173.99 128.27 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "26e6d04d-cba9-47df-893b-e730e4fdfc48")
+		(property "Reference" "R29"
+			(at 173.99 130.302 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "120k"
+			(at 173.99 132.842 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 173.99 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 173.99 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 173.99 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8e5bab06-67c6-4abc-914b-9fd71dfdf9fb")
+		)
+		(pin "1"
+			(uuid "1bfe7ee6-da8a-4371-8a19-b742c6f31aba")
+		)
+		(instances
+			(project "hlavni_deska_vlcrfon"
+				(path "/867a50dd-dd9b-496b-b9fa-1eee3d409426/2695ec19-a3c7-43b9-8b19-adeb9fec04ed"
+					(reference "R29")
 					(unit 1)
 				)
 			)
@@ -2323,83 +2627,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 166.37 128.27 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3db317d6-8664-4578-b1dc-74d3c91672b9")
-		(property "Reference" "TP8"
-			(at 172.72 128.27 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 169.672 130.81 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D4.0mm"
-			(at 166.37 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 166.37 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 166.37 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e6ac42c6-7320-4fc8-a280-8b6baf8937af")
-		)
-		(instances
-			(project "hlavni_deska_vlcrfon"
-				(path "/867a50dd-dd9b-496b-b9fa-1eee3d409426/2695ec19-a3c7-43b9-8b19-adeb9fec04ed"
-					(reference "TP8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GNDA")
 		(at 146.05 113.03 180)
 		(unit 1)
@@ -2634,83 +2861,6 @@
 			(project "hlavni_deska_vlcrfon"
 				(path "/867a50dd-dd9b-496b-b9fa-1eee3d409426/2695ec19-a3c7-43b9-8b19-adeb9fec04ed"
 					(reference "C15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 166.37 123.19 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "69c19fcf-c7a2-4476-93c5-8cbf000b2252")
-		(property "Reference" "TP7"
-			(at 172.72 123.19 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 169.672 125.73 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D4.0mm"
-			(at 166.37 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 166.37 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 166.37 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "601817c1-70c6-4607-a33c-05b21ad20967")
-		)
-		(instances
-			(project "hlavni_deska_vlcrfon"
-				(path "/867a50dd-dd9b-496b-b9fa-1eee3d409426/2695ec19-a3c7-43b9-8b19-adeb9fec04ed"
-					(reference "TP7")
 					(unit 1)
 				)
 			)
@@ -3665,6 +3815,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_Small")
+		(at 180.34 133.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d7271f1c-30a1-4390-b13d-a8e918ff3628")
+		(property "Reference" "R30"
+			(at 182.88 132.0799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 182.88 134.6199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 180.34 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 180.34 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 180.34 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0da9f51b-5189-47bd-b537-1ab20c346839")
+		)
+		(pin "1"
+			(uuid "4b777239-6ae4-4ded-bbbd-7386c62008b1")
+		)
+		(instances
+			(project "hlavni_deska_vlcrfon"
+				(path "/867a50dd-dd9b-496b-b9fa-1eee3d409426/2695ec19-a3c7-43b9-8b19-adeb9fec04ed"
+					(reference "R30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 132.08 78.74 0)
 		(unit 1)
@@ -3740,6 +3972,88 @@
 			(project "hlavni_deska_vlcrfon"
 				(path "/867a50dd-dd9b-496b-b9fa-1eee3d409426/2695ec19-a3c7-43b9-8b19-adeb9fec04ed"
 					(reference "C23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 196.85 133.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "df2f9319-5084-46b0-862d-6670db1ceb59")
+		(property "Reference" "R31"
+			(at 199.39 132.0799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 199.39 134.6199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 196.85 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 196.85 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 196.85 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "9fa7c297-5298-41c9-855a-fa1f6e27ab5d")
+		)
+		(pin "1"
+			(uuid "1605e215-3978-4c1e-a9a4-bc9443b1dcaa")
+		)
+		(instances
+			(project "hlavni_deska_vlcrfon"
+				(path "/867a50dd-dd9b-496b-b9fa-1eee3d409426/2695ec19-a3c7-43b9-8b19-adeb9fec04ed"
+					(reference "R31")
 					(unit 1)
 				)
 			)
