@@ -4642,6 +4642,16 @@
 		)
 		(uuid "64f6f53d-5d50-4553-97d4-ad46c19d5bbf")
 	)
+	(text "MICHAL DAVID"
+		(exclude_from_sim no)
+		(at 205.74 118.745 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "89eb1ec9-da38-448b-b268-0ce068b313eb")
+	)
 	(text "32.768 kHz"
 		(exclude_from_sim no)
 		(at 64.77 99.06 0)
